@@ -1,0 +1,7 @@
+# El node_modules del host trae el binario nativo de esbuild (Windows).
+# El contenedor Linux lo instala con `npm ci`. No copiar el del host.
+node_modules
+dist
+.git
+*.log
+npm-debug.log*

@@ -1,0 +1,35 @@
+# Dependencias
+node_modules/
+
+# Builds
+dist/
+build/
+*.tsbuildinfo
+
+# Secretos / entorno — NUNCA commitear (.env.example sí se versiona)
+.env
+.env.local
+.env.*.local
+api/.env
+web/.env
+*.pem
+*.key
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Cobertura de tests
+coverage/
+
+# Caché
+.cache/
+.vite/
+
+# Sistema operativo / editores
+.DS_Store
+Thumbs.db
+.idea/

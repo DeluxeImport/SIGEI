@@ -1,0 +1,9 @@
+# El node_modules del host trae binarios nativos (argon2, prisma) compilados
+# para Windows. NO deben copiarse al contexto: el contenedor Linux los instala
+# con `npm ci`. Copiarlos provoca "Exec format error" al cargar .node.
+node_modules
+dist
+.git
+*.log
+npm-debug.log*
+coverage

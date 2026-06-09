@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-sans text-gray-800 bg-gray-50;
+  }
+  h1, h2, h3 {
+    @apply font-display;
+  }
+}
+
+@layer components {
+  .btn { @apply inline-flex items-center gap-2 px-4 py-2 rounded-lg font-medium text-sm transition-all focus:outline-none focus:ring-2 focus:ring-offset-1 disabled:opacity-50 disabled:cursor-not-allowed; }
+  .btn-primary { @apply btn bg-primary text-white hover:bg-primary-800 focus:ring-primary; }
+  .btn-secondary { @apply btn bg-gray-100 text-gray-700 hover:bg-gray-200 focus:ring-gray-400; }
+  .btn-danger { @apply btn bg-red-600 text-white hover:bg-red-700 focus:ring-red-500; }
+  .btn-ghost { @apply btn bg-transparent text-gray-600 hover:bg-gray-100 focus:ring-gray-400; }
+  .btn-sm { @apply btn px-3 py-1.5 text-xs; }
+
+  .card { @apply bg-white rounded-xl border border-gray-200 shadow-sm; }
+  .card-header { @apply px-6 py-4 border-b border-gray-100; }
+  .card-body { @apply p-6; }
+
+  .input { @apply block w-full rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm placeholder-gray-400 focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary disabled:bg-gray-50 disabled:text-gray-500; }
+  .label { @apply block text-sm font-medium text-gray-700 mb-1; }
+  .field-error { @apply text-xs text-red-600 mt-1; }
+
+  .badge { @apply inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold; }
+  .badge-activo     { @apply badge bg-green-100 text-green-800; }
+  .badge-inactivo   { @apply badge bg-gray-100 text-gray-600; }
+  .badge-reparacion { @apply badge bg-amber-100 text-amber-800; }
+  .badge-abierto    { @apply badge bg-blue-100 text-blue-700; }
+  .badge-asignado   { @apply badge bg-indigo-100 text-indigo-700; }
+  .badge-en-proceso { @apply badge bg-purple-100 text-purple-700; }
+  .badge-en-espera  { @apply badge bg-orange-100 text-orange-700; }
+  .badge-resuelto   { @apply badge bg-teal-100 text-teal-700; }
+  .badge-cerrado    { @apply badge bg-gray-100 text-gray-600; }
+  .badge-rechazado  { @apply badge bg-red-100 text-red-700; }
+  .badge-critica    { @apply badge bg-red-100 text-red-700; }
+  .badge-alta       { @apply badge bg-orange-100 text-orange-700; }
+  .badge-media      { @apply badge bg-blue-100 text-blue-700; }
+  .badge-baja       { @apply badge bg-gray-100 text-gray-500; }
+
+  .table-wrapper { @apply overflow-x-auto rounded-xl border border-gray-200; }
+  .table { @apply min-w-full divide-y divide-gray-200; }
+  .table thead { @apply bg-gray-50; }
+  .table th { @apply px-4 py-3 text-left text-xs font-semibold text-gray-500 uppercase tracking-wide; }
+  .table tbody tr { @apply hover:bg-gray-50 transition-colors; }
+  .table td { @apply px-4 py-3 text-sm text-gray-700; }
+
+  .sidebar-link { @apply flex items-center gap-3 px-3 py-2 rounded-lg text-sm font-medium text-gray-600 hover:bg-primary/10 hover:text-primary transition-colors; }
+  .sidebar-link.active { @apply bg-primary/10 text-primary; }
+
+  .stat-card { @apply card p-5 flex items-center gap-4; }
+  .stat-icon { @apply w-10 h-10 rounded-lg flex items-center justify-center flex-shrink-0; }
+  .stat-value { @apply text-2xl font-bold font-display; }
+  .stat-label { @apply text-xs text-gray-500 uppercase tracking-wide mt-0.5; }
+}
